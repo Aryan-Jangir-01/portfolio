@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Aryan Jangir — Portfolio</title>
+  <meta name="description" content="Portfolio of Aryan Jangir — 2nd-year engineering student, projects, skills, contact." />
+
+  <!-- CSS link -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body data-theme="dark">
+  <header class="container">
+    <div class="brand">
+      <div class="logo"><span>AJ</span></div>
+      <div>
+        <div style="font-weight:700">Aryan Jangir</div>
+        <div style="font-size:12px;color:var(--muted)">2nd-year Engineering • Jaipur</div>
+      </div>
+    </div>
+
+    <div style="display:flex;align-items:center;gap:12px">
+      <nav class="muted">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="theme-toggle" id="themeToggle" title="Toggle theme">🌗</div>
+      <a class="cta" href="#contact">Hire Me</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="intro">
+        <h1>Hi, I'm <span class="highlight">Aryan Jangir</span></h1>
+        <p>2nd-year engineering student building web projects, crypto dashboards and tools. I love clean UI, algorithms and small, useful apps.</p>
+        <div class="badges">
+          <div class="badge">Web Developer</div>
+          <div class="badge">React • JS • C</div>
+          <div class="badge">Open to internships</div>
+        </div>
+
+        <div style="margin-top:18px">
+          <a class="btn" href="#projects">See Projects</a>
+          <a class="btn secondary" href="mailto:your.email@example.com">Contact</a>
+        </div>
+      </div>
+
+      <aside class="card profile">
+        <div class="avatar">AJ</div>
+        <div style="font-weight:700">Aryan Jangir</div>
+        <div class="muted" style="font-size:13px">Frontend • Backend • ML basics</div>
+
+        <div class="social-buttons">
+          <a href="https://github.com/aryanjangir" class="social-btn">🐙 GitHub</a>
+          <a href="https://www.linkedin.com/in/aryanjangir" class="social-btn">🔗 LinkedIn</a>
+          <a href="https://www.instagram.com/aryanjangir_01?igsh=ZHpuZm9tMmN1ZmZx" class="social-btn">📸 Instagram</a>
+
+        </div>
+
+        <div style="margin-top:12px;width:100%">
+          <div class="glass">
+            <div style="display:flex;justify-content:space-between;align-items:center">
+              <div>
+                <div style="font-weight:700">Available for internships</div>
+                <div class="muted" style="font-size:13px">Open to remote/in-office</div>
+              </div>
+              <a href="#contact" class="btn">Message</a>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <div class="card">
+        <h2>About Me</h2>
+        <p class="muted">I am a second-year engineering student from Jaipur. I build small web apps and enjoy problem solving, system design and exploring crypto-related projects. I like to learn by building real things and contributing to open source.</p>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <div class="section-header">
+        <h2>Projects</h2>
+        <a href="#" class="muted">See more →</a>
+      </div>
+
+      <div class="grid-3">
+        <div class="project card">
+          <h3>Crypto Dashboard</h3>
+          <div class="muted small">React + API + Responsive</div>
+          <p class="muted">A dashboard that shows live prices, charts and wallet connection (demo data). Includes dark mode and mobile support.</p>
+          <a href="#" class="btn">View</a>
+        </div>
+
+        <div class="project card">
+          <h3>Notes Sharing App</h3>
+          <div class="muted small">HTML • React • Firebase</div>
+          <p class="muted">A simple notes upload and share platform with auth, otp verification and admin panel.</p>
+          <a href="#" class="btn">View</a>
+        </div>
+
+        <div class="project card">
+          <h3>Algorithm Visualizer</h3>
+          <div class="muted small">JS • Visualization</div>
+          <p class="muted">Interactive visualizations for sorting and graph algorithms — helpful for learning and interviews.</p>
+          <a href="#" class="btn">View</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="card">
+        <div class="skills">
+          <div class="skill">HTML</div>
+          <div class="skill">CSS</div>
+          <div class="skill">JavaScript</div>
+          <div class="skill">React</div>
+          <div class="skill">Node.js</div>
+          <div class="skill">MongoDB</div>
+          <div class="skill">C</div>
+          <div class="skill">Algorithms</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="card contact-grid">
+        <div>
+          <form id="contactForm">
+            <label>Your name</label>
+            <input type="text" id="name" placeholder="Your name" required>
+            <label>Email</label>
+            <input type="email" id="email" placeholder="you@example.com" required>
+            <label>Message</label>
+            <textarea id="message" rows="6" placeholder="How can I help?" required></textarea>
+            <div class="form-buttons">
+              <button type="submit" class="btn">Send Message</button>
+              <button type="button" id="downloadResume" class="btn secondary">Download CV</button>
+            </div>
+          </form>
+        </div>
+
+        <aside class="glass">
+          <h3>Get in touch</h3>
+          <p class="muted">Email: your.email@example.com</p>
+          <p class="muted">Location: Jaipur, India</p>
+          <a class="btn" href="mailto:your.email@example.com">Email Me</a>
+        </aside>
+      </div>
+    </section>
+
+    <footer>
+      Built with • <span class="muted">Made by Aryan Jangir</span>
+    </footer>
+  </main>
+
+  <!-- JS link -->
+  <script src="script.js"></script>
+</body>
+</html>
